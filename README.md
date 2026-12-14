@@ -124,14 +124,7 @@ python gui_digit_recognizer.py
 - Integrate with **OCR pipelines** for real-world handwriting recognition.  
 - Add **live probability bar chart** in GUI for all 10 digits.  
 
----
 
-## 📜 License
-
-MIT License © 2025 — Uzair Teli  
-Free to use, modify, and distribute with attribution.
-
----
 
 ## 🤝 Acknowledgments
 
